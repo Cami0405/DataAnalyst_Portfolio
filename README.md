@@ -6,7 +6,7 @@
 ---
 
 ### About Me
-Data Analyst with a strong passion for turning data into actionable insights. My projects focus on **data cleaning, exploratory analysis, visualization, and predictive modeling**.
+These are the data analysis projects that showcase my academically acquired skills and my experience as a data analyst. The projects cover topics ranging from data visualization, cleaning, processing, and transformation to predictive modeling and visualization. 📊💡
 
 ---
 
